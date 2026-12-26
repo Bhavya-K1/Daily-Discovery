@@ -2,6 +2,11 @@ import { h, link, formatDate, plural, countryName } from './dom.js'
 import { CATEGORY_SINGULAR } from '../engine/options.js'
 import { timing } from '../engine/dates.js'
 
+const SOURCES = {
+  official: 'Checked on the organiser’s site',
+  listing: 'Taken from an event listing, not the organiser’s own page',
+  search: 'Taken from search results, as the organiser’s page could not be opened'
+}
 export const place = item => item.location.mode === 'online' ? 'Online' : `${item.location.city}, ${countryName(item.location.country)}`
 
 export function whenBlock(item, today) {
@@ -83,7 +88,7 @@ export function detail(ctx, { item, eligibility }, reason) {
     h('div', { class: 'actions' },
       link(item.url, { class: 'button', onClick: () => ctx.opened(item.id) }, 'Open page'),
       when.date && h('button', { class: 'quiet', onClick: () => ctx.addToCalendar(item) }, 'Add to calendar')),
-    h('p', { class: 'source' }, item.source.level === 'official' ? 'Checked on the organiser’s site' : 'Taken from an event listing, not the organiser’s own page',
+    h('p', { class: 'source' }, SOURCES[item.source.level],
       ` on ${formatDate(item.source.checkedOn)}. `, link(item.source.url, {}, 'See the source'), '. Dates and rules can change.')
   ]
 }

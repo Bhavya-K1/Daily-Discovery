@@ -19,7 +19,7 @@ export function checkData(data) {
     if (!item.goals.length || !item.interests.length) bad('needs at least one goal and one interest')
     for (const d of [item.opensOn, item.startsOn, item.endsOn, ...item.deadlines.map(x => x.date)]) if (d != null && !isDate(d)) bad(`bad date ${d}`)
     if (!isDate(item.source?.checkedOn)) bad('source.checkedOn is missing')
-    if (!['official', 'listing'].includes(item.source?.level)) bad('source.level must be official or listing')
+    if (!['official', 'listing', 'search'].includes(item.source?.level)) bad('source.level must be official, listing or search')
     if (!item.deadlines.length && !item.startsOn && !item.alwaysOpen) bad('needs a deadline, a start date or alwaysOpen')
     if (!['online', 'in-person'].includes(item.location.mode)) bad('location.mode must be online or in-person')
     if (item.location.mode === 'in-person' && !(item.location.city && /^[A-Z]{2}$/.test(item.location.country || ''))) bad('in-person listings need a city and a two-letter country')

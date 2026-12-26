@@ -32,7 +32,7 @@ If the port is in use, run `PORT=4181 npm start`. Opening `index.html` directly 
 
 | Area | Works now | Proposed |
 | --- | --- | --- |
-| Opportunities | 32 real listings, checked by hand on 23 December 2026 | Automatic collection, submissions and review |
+| Opportunities | 32 real listings, checked on 23 December 2026. 29 were checked on the organiser’s site | Automatic collection, submissions and review |
 | Shortlist | Eligibility checks, ranking, explanations and one different pick a day | Ranking tuned with data from many users |
 | Feedback | Four corrections, with undo and visible learning | “Report a wrong detail” |
 | Reminders | In the app, optional alerts while it is open, and calendar files | Email or push when the app is closed |

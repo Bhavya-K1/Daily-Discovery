@@ -34,7 +34,7 @@ The first catalogue has a clear bias. It favours technology, English-language pr
 
 ## Listing safety
 
-Every listing records its source and the date it was checked. Two come from an event listing site and are labelled that way. Before opening submissions to others, add checks for fees, fake organisers and requests for unnecessary personal details.
+Every listing records its source and the date it was checked. Two come from an event listing site, and one (UN Online Volunteering) comes from search results because its page could not be opened. All three are labelled that way. Before opening submissions to others, add checks for fees, fake organisers and requests for unnecessary personal details.
 
 ## Before any shared version
 
