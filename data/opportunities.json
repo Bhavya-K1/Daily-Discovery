@@ -1,0 +1,1952 @@
+{
+  "checkedOn": "2026-12-23",
+  "opportunities": [
+    {
+      "id": "gsoc-2027",
+      "title": "Google Summer of Code 2027",
+      "organisation": "Google",
+      "category": "fellowship",
+      "summary": "A mentored open source coding project with a stipend for people new to open source.",
+      "url": "https://developers.google.com/open-source/gsoc/timeline",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": "2027-03-15",
+      "deadlines": [
+        {
+          "date": "2027-03-30",
+          "label": "Applications close, 18:00 UTC"
+        }
+      ],
+      "startsOn": "2027-05-24",
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "90 to 350 hours over 8 to 22 weeks",
+        "hoursPerWeek": 15,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "funded",
+        "label": "Free, with a stipend"
+      },
+      "goals": [
+        "learn",
+        "career"
+      ],
+      "interests": [
+        "software",
+        "open-source",
+        "ai"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": [
+          "RU",
+          "BY",
+          "CU",
+          "IR",
+          "KP",
+          "SY"
+        ],
+        "minAge": 18,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You are a student or new to open source",
+          "You are eligible to work where you live"
+        ]
+      },
+      "nextAction": "Shortlist mentoring organisations when the list is published on 18 February",
+      "caution": null,
+      "source": {
+        "url": "https://developers.google.com/open-source/gsoc/faq",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "spm-summit-india-2027",
+      "title": "Software Product Management Summit India 2027",
+      "organisation": "IIM Bangalore and ISPMA",
+      "category": "event",
+      "summary": "A three-day gathering of product managers at IIM Bangalore, with a research track on the first day.",
+      "url": "https://spmsummit.org/india",
+      "location": {
+        "mode": "in-person",
+        "city": "Bengaluru",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": "2027-02-11",
+      "endsOn": "2027-02-13",
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "Up to 3 days",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "unknown",
+        "label": "Ticket price not announced"
+      },
+      "goals": [
+        "network",
+        "career",
+        "learn"
+      ],
+      "interests": [
+        "product",
+        "ai",
+        "leadership"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "Registration had not opened, so entry rules are not published"
+        ]
+      },
+      "nextAction": "Check the summit page for registration, which had not opened when this was checked",
+      "caution": null,
+      "source": {
+        "url": "https://easychair.org/cfp/spmsummit2027",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "product-mixer-blr-5",
+      "title": "Bangalore Product Mixer #5",
+      "organisation": "Product Reactor",
+      "category": "event",
+      "summary": "An evening of networking for working product managers. The host approves each request to attend.",
+      "url": "https://techsnap.in/events/bangalore-product-mixer-sharp-5-by-product-reactor-ed7921f7",
+      "location": {
+        "mode": "in-person",
+        "city": "Bengaluru",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": "2027-01-23",
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "One evening",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "network",
+        "career"
+      ],
+      "interests": [
+        "product",
+        "startups"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": "no-students",
+        "group": null,
+        "confirm": [
+          "The host approves each attendee"
+        ]
+      },
+      "nextAction": "Request a place through the organiser link",
+      "caution": null,
+      "source": {
+        "url": "https://techsnap.in/events/bangalore-product-mixer-sharp-5-by-product-reactor-ed7921f7",
+        "level": "listing",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "cncf-blr-jan-2027",
+      "title": "CNCF Bengaluru Meetup, January 2027",
+      "organisation": "CNCF Bengaluru",
+      "category": "event",
+      "summary": "A Saturday meetup for people working with cloud native software.",
+      "url": "https://techsnap.in/events/cncf-bengaluru-meetup-january-2027-d4ef8193",
+      "location": {
+        "mode": "in-person",
+        "city": "Bengaluru",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": "2027-01-30",
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "One day or less",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "unknown",
+        "label": "Cost not stated"
+      },
+      "goals": [
+        "network",
+        "learn"
+      ],
+      "interests": [
+        "software",
+        "open-source"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "The listing does not state who can attend"
+        ]
+      },
+      "nextAction": "Check the venue and register through the organiser link",
+      "caution": null,
+      "source": {
+        "url": "https://techsnap.in/events/cncf-bengaluru-meetup-january-2027-d4ef8193",
+        "level": "listing",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "startuplive-blr-2027",
+      "title": "StartupLive Bangalore'27",
+      "organisation": "StartupLive",
+      "category": "event",
+      "summary": "Two days of pitching, team building and mentoring for founders and for professionals who want to join a team.",
+      "url": "https://startuplive.ngo/events/startuplive-bangalore27",
+      "location": {
+        "mode": "in-person",
+        "city": "Bengaluru",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": "2027-01-29",
+      "endsOn": "2027-01-30",
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "2 days",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "startup",
+        "network"
+      ],
+      "interests": [
+        "startups",
+        "product",
+        "design"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Register as a startup, innovator or visitor",
+      "caution": "Capacity is 200 people.",
+      "source": {
+        "url": "https://startuplive.ngo/events/startuplive-bangalore27",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "jaipur-lit-fest-2027",
+      "title": "Jaipur Literature Festival 2027",
+      "organisation": "Teamwork Arts",
+      "category": "travel",
+      "summary": "Five days of talks, music and books at the 20th edition of the festival in Jaipur.",
+      "url": "https://jaipurliteraturefestival.org/registration",
+      "location": {
+        "mode": "in-person",
+        "city": "Jaipur",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": "2027-01-14",
+      "endsOn": "2027-01-18",
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "1 to 5 days",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "paid",
+        "label": "From ₹200, or ₹100 for students"
+      },
+      "goals": [
+        "travel",
+        "network"
+      ],
+      "interests": [
+        "culture",
+        "writing"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Register and choose your days",
+      "caution": null,
+      "source": {
+        "url": "https://jaipurliteraturefestival.org/registration",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "teach-for-india-2027",
+      "title": "Teach For India Fellowship 2027",
+      "organisation": "Teach For India",
+      "category": "fellowship",
+      "summary": "A two-year paid fellowship as a full-time teacher in an under-resourced school in one of nine Indian cities.",
+      "url": "https://apply.teachforindia.org/",
+      "location": {
+        "mode": "in-person",
+        "city": "Bengaluru",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-02-07",
+          "label": "Applications close, 11:59 pm IST"
+        }
+      ],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "Full time for 2 years",
+        "hoursPerWeek": null,
+        "fullTime": true
+      },
+      "cost": {
+        "type": "funded",
+        "label": "Free, with a stipend"
+      },
+      "goals": [
+        "impact",
+        "career"
+      ],
+      "interests": [
+        "education",
+        "social-impact",
+        "leadership"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": "bachelor",
+        "finalYearOk": true,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You are an Indian citizen or hold OCI status",
+          "You have not applied since July 2026"
+        ]
+      },
+      "nextAction": "Start the online application",
+      "caution": "Bengaluru is one of nine placement cities. You may be placed elsewhere.",
+      "source": {
+        "url": "https://www.teachforindia.org/faqs/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "young-india-fellowship-2028",
+      "title": "Young India Fellowship, Class of 2028",
+      "organisation": "Ashoka University",
+      "category": "fellowship",
+      "summary": "A one-year residential postgraduate programme across disciplines, near Delhi.",
+      "url": "https://www.ashoka.edu.in/yif-admissions/",
+      "location": {
+        "mode": "in-person",
+        "city": "Sonipat",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-01-10",
+          "label": "Round 1 closes"
+        },
+        {
+          "date": "2027-03-21",
+          "label": "Round 2 closes"
+        }
+      ],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "Full time for 1 year",
+        "hoursPerWeek": null,
+        "fullTime": true
+      },
+      "cost": {
+        "type": "paid",
+        "label": "Tuition applies. Scholarships are available"
+      },
+      "goals": [
+        "learn",
+        "career"
+      ],
+      "interests": [
+        "leadership",
+        "education",
+        "writing"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": "bachelor",
+        "finalYearOk": true,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Start the application and choose a round",
+      "caution": null,
+      "source": {
+        "url": "https://www.ashoka.edu.in/yif-admissions/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "aicd-hackathon-2027",
+      "title": "AICD Global Hackathon 2027: App + Agent",
+      "organisation": "AI Community Days",
+      "category": "hackathon",
+      "summary": "Build an app with an AI agent inside it, then compete at country, continent and global level online.",
+      "url": "https://aicommunitydays.ai/hackathon",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-01-05",
+          "label": "Team applications close, 23:59 Paris time"
+        }
+      ],
+      "startsOn": "2027-01-16",
+      "endsOn": "2027-04-24",
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "Rounds run from January to April",
+        "hoursPerWeek": 8,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "learn",
+        "startup",
+        "network"
+      ],
+      "interests": [
+        "ai",
+        "software",
+        "product"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You have a team of 2 to 5 people"
+        ]
+      },
+      "nextAction": "Agree a team of 2 to 5 and submit your idea",
+      "caution": null,
+      "source": {
+        "url": "https://aicommunitydays.ai/hackathon",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "beyond-the-prompt-2027",
+      "title": "Beyond the Prompt 2027",
+      "organisation": "Fund'ex Global",
+      "category": "hackathon",
+      "summary": "A 48-hour online AI and automation hackathon that welcomes beginners and no-code builders.",
+      "url": "https://www.fundexglobal.vc/hackathon",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-01-20",
+          "label": "Registration closes, 12:00 UTC"
+        }
+      ],
+      "startsOn": "2027-01-23",
+      "endsOn": "2027-01-25",
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "One weekend",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "learn",
+        "startup"
+      ],
+      "interests": [
+        "ai",
+        "product"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": 18,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Register and ask to be matched with a team if you need one",
+      "caution": "Only teams with a member living in Australia can win prizes. Other teams can still build and get feedback.",
+      "source": {
+        "url": "https://www.fundexglobal.vc/hackathon",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "yc-spring-2027",
+      "title": "Y Combinator Spring 2027",
+      "organisation": "Y Combinator",
+      "category": "grant",
+      "summary": "Funding and a three-month programme in San Francisco for early-stage startups.",
+      "url": "https://www.ycombinator.com/apply",
+      "location": {
+        "mode": "in-person",
+        "city": "San Francisco",
+        "country": "US"
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-02-22",
+          "label": "On-time deadline, 8 pm Pacific"
+        }
+      ],
+      "startsOn": "2027-03-01",
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "Full time, March to June",
+        "hoursPerWeek": null,
+        "fullTime": true
+      },
+      "cost": {
+        "type": "funded",
+        "label": "No fee found. YC invests for equity"
+      },
+      "goals": [
+        "startup",
+        "funding"
+      ],
+      "interests": [
+        "startups",
+        "product",
+        "ai",
+        "software"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You have a startup or a founding team",
+          "You can travel to the United States"
+        ]
+      },
+      "nextAction": "Draft the application with your co-founders",
+      "caution": "The start date is shown as 1 March because YC gives only the month.",
+      "source": {
+        "url": "https://www.ycombinator.com/apply",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "emergent-ventures",
+      "title": "Emergent Ventures grants",
+      "organisation": "Mercatus Center",
+      "category": "grant",
+      "summary": "Grants and fellowships for people with ambitious ideas to improve society, including a dedicated India programme.",
+      "url": "https://www.mercatus.org/emergent-ventures",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": "No closing date is listed",
+      "commitment": {
+        "label": "Set by your project",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "funded",
+        "label": "Free to apply"
+      },
+      "goals": [
+        "funding",
+        "startup",
+        "impact"
+      ],
+      "interests": [
+        "startups",
+        "social-impact",
+        "education"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": 13,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Write the application in your own words",
+      "caution": "Applications written by AI are rejected.",
+      "source": {
+        "url": "https://www.mercatus.org/emergent-ventures",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "technovation-accelerator-2027",
+      "title": "Technovation Accelerator 2027",
+      "organisation": "Technovation",
+      "category": "grant",
+      "summary": "A 12-week online accelerator for women-led ventures building with AI.",
+      "url": "https://www.technovation.org/accelerator",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-02-26",
+          "label": "Applications close"
+        }
+      ],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "12 weeks, hours set by you",
+        "hoursPerWeek": 5,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "startup",
+        "learn",
+        "funding"
+      ],
+      "interests": [
+        "ai",
+        "startups",
+        "product"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": 19,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": "women",
+        "confirm": [
+          "Women lead the venture and do the building"
+        ]
+      },
+      "nextAction": "Prepare a two-minute video pitch",
+      "caution": "The final level is held in person in Madrid.",
+      "source": {
+        "url": "https://www.technovation.org/accelerator",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "cs50x",
+      "title": "CS50: Introduction to Computer Science",
+      "organisation": "Harvard University",
+      "category": "course",
+      "summary": "Harvard’s introduction to computer science, open to beginners and taught at your own pace.",
+      "url": "https://cs50.harvard.edu/x/",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "11 weeks of material, at your own pace",
+        "hoursPerWeek": 8,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "learn",
+        "career"
+      ],
+      "interests": [
+        "software",
+        "data"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Open Week 0 and watch the first lecture",
+      "caution": null,
+      "source": {
+        "url": "https://cs50.harvard.edu/x/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "elements-of-ai",
+      "title": "Elements of AI",
+      "organisation": "University of Helsinki and MinnaLearn",
+      "category": "course",
+      "summary": "A plain-language introduction to what AI can and cannot do, with no programming needed.",
+      "url": "https://www.elementsofai.com/",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "At your own pace",
+        "hoursPerWeek": 3,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "learn"
+      ],
+      "interests": [
+        "ai",
+        "product",
+        "leadership"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Start the first chapter",
+      "caution": null,
+      "source": {
+        "url": "https://www.elementsofai.com/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "hf-agents-course",
+      "title": "AI Agents Course",
+      "organisation": "Hugging Face",
+      "category": "course",
+      "summary": "A practical course on building AI agents, from the basics to a final project.",
+      "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "3 to 4 hours for each weekly unit",
+        "hoursPerWeek": 4,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "learn",
+        "career"
+      ],
+      "interests": [
+        "ai",
+        "software"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Read Unit 0 and check the prerequisites",
+      "caution": null,
+      "source": {
+        "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ai-fluency",
+      "title": "AI Fluency: Framework and Foundations",
+      "organisation": "Anthropic",
+      "category": "course",
+      "summary": "A course on working with AI systems effectively and responsibly.",
+      "url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "At your own pace",
+        "hoursPerWeek": 2,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "learn",
+        "career"
+      ],
+      "interests": [
+        "ai",
+        "product",
+        "leadership"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Register and open the first lesson",
+      "caution": null,
+      "source": {
+        "url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "un-online-volunteering",
+      "title": "UN Online Volunteering",
+      "organisation": "United Nations Volunteers",
+      "category": "volunteering",
+      "summary": "Support UN bodies and civil society groups remotely with skills such as writing, design and research.",
+      "url": "https://www.unv.org/become-online-volunteer",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": "Each assignment has its own closing date",
+      "commitment": {
+        "label": "Up to 20 hours a week, for up to 12 weeks",
+        "hoursPerWeek": 10,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free and unpaid"
+      },
+      "goals": [
+        "impact",
+        "career",
+        "network"
+      ],
+      "interests": [
+        "social-impact",
+        "writing",
+        "design",
+        "data"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": 18,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "Each host organisation sets its own requirements"
+        ]
+      },
+      "nextAction": "Create a profile and filter for online assignments",
+      "caution": null,
+      "source": {
+        "url": "https://unv.org/node/35935",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "zooniverse",
+      "title": "Zooniverse citizen science",
+      "organisation": "Zooniverse",
+      "category": "volunteering",
+      "summary": "Help researchers classify images, recordings and text. No training is needed.",
+      "url": "https://www.zooniverse.org/",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "A few minutes at a time",
+        "hoursPerWeek": 1,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "impact",
+        "learn"
+      ],
+      "interests": [
+        "data",
+        "education",
+        "culture"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Pick a project and try one classification",
+      "caution": null,
+      "source": {
+        "url": "https://www.zooniverse.org/about",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "adplist-mentorship",
+      "title": "ADPList mentorship",
+      "organisation": "ADPList",
+      "category": "community",
+      "summary": "Book one-to-one time with mentors in product, design and technology.",
+      "url": "https://adplist.org/",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "One session at a time",
+        "hoursPerWeek": 1,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "paid",
+        "label": "Free to join. Payment starts at the first booking"
+      },
+      "goals": [
+        "career",
+        "network",
+        "learn"
+      ],
+      "interests": [
+        "product",
+        "design",
+        "leadership"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Choose a mentor and prepare one or two questions",
+      "caution": null,
+      "source": {
+        "url": "https://adplist.org/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "mlh-fellowship-spring-2027",
+      "title": "MLH Fellowship, Spring 2027",
+      "organisation": "Major League Hacking",
+      "category": "fellowship",
+      "summary": "A remote 12-week fellowship working on real open source projects with mentors.",
+      "url": "https://fellowship.mlh.com/programs/software-engineering",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": "2027-01-25",
+      "endsOn": "2027-04-16",
+      "alwaysOpen": false,
+      "dateNote": "Closes a few weeks before 25 January. No exact date is given",
+      "commitment": {
+        "label": "20 hours a week for 12 weeks",
+        "hoursPerWeek": 20,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free. Some programmes pay a stipend"
+      },
+      "goals": [
+        "learn",
+        "career"
+      ],
+      "interests": [
+        "software",
+        "open-source"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": [
+          "CU",
+          "IR",
+          "KP",
+          "SY"
+        ],
+        "minAge": 18,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You can code well in at least one language"
+        ]
+      },
+      "nextAction": "Apply early, as places are reviewed on a rolling basis",
+      "caution": null,
+      "source": {
+        "url": "https://fellowship.mlh.com/programs/software-engineering",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wikimedia-rapid-fund",
+      "title": "Wikimedia Rapid Fund",
+      "organisation": "Wikimedia Foundation",
+      "category": "grant",
+      "summary": "Small grants for local projects such as edit-a-thons, contests and photo walks.",
+      "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-02-01",
+          "label": "Cycle 4 closes"
+        },
+        {
+          "date": "2027-04-01",
+          "label": "Cycle 5 closes"
+        }
+      ],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "A project of 1 to 12 months",
+        "hoursPerWeek": 3,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "funded",
+        "label": "Funds 500 to 5,000 USD on average"
+      },
+      "goals": [
+        "funding",
+        "impact"
+      ],
+      "interests": [
+        "culture",
+        "open-source",
+        "education",
+        "writing"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You are active in, or work with, the Wikimedia community"
+        ]
+      },
+      "nextAction": "Read the criteria and sketch a project of up to 12 months",
+      "caution": null,
+      "source": {
+        "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "fosdem-2027",
+      "title": "FOSDEM 2027",
+      "organisation": "FOSDEM",
+      "category": "event",
+      "summary": "A free weekend conference for open source developers in Brussels.",
+      "url": "https://fosdem.org/2027/",
+      "location": {
+        "mode": "in-person",
+        "city": "Brussels",
+        "country": "BE"
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": "2027-01-30",
+      "endsOn": "2027-01-31",
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "A weekend, plus travel",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free entry. Travel is extra"
+      },
+      "goals": [
+        "network",
+        "travel",
+        "learn"
+      ],
+      "interests": [
+        "open-source",
+        "software"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Browse the schedule and check visa timing before you book",
+      "caution": "Check visa processing times first. There may be too little time left to get one.",
+      "source": {
+        "url": "https://www.fosdem.org/2027/practical/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wearedevelopers-diversity-2027",
+      "title": "WeAreDevelopers World Congress diversity scholarship",
+      "organisation": "WeAreDevelopers",
+      "category": "scholarship",
+      "summary": "Conference tickets in Berlin for people from groups that are underrepresented among developers.",
+      "url": "https://www.wearedevelopers.com/world-congress/diversity-scholarships",
+      "location": {
+        "mode": "in-person",
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-05-31",
+          "label": "Applications close"
+        }
+      ],
+      "startsOn": "2027-07-14",
+      "endsOn": "2027-07-16",
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "3 days, plus travel",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "funded",
+        "label": "Free ticket. Travel is not mentioned"
+      },
+      "goals": [
+        "network",
+        "travel",
+        "funding"
+      ],
+      "interests": [
+        "software",
+        "ai"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You belong to a group underrepresented in the developer community"
+        ]
+      },
+      "nextAction": "Complete the short application form",
+      "caution": null,
+      "source": {
+        "url": "https://www.wearedevelopers.com/world-congress/diversity-scholarships",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "nfl-big-data-bowl-2027",
+      "title": "NFL Big Data Bowl 2027",
+      "organisation": "NFL and Kaggle",
+      "category": "hackathon",
+      "summary": "Analyse player tracking data and present an insight that teams could use.",
+      "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-01-06",
+          "label": "Final submissions, 11:59 pm UTC"
+        }
+      ],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "A multi-day analysis project",
+        "hoursPerWeek": 10,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "learn",
+        "career"
+      ],
+      "interests": [
+        "data"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You meet the entry rules on Kaggle"
+        ]
+      },
+      "nextAction": "Join on Kaggle and read the rules",
+      "caution": null,
+      "source": {
+        "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "kaggle-getting-started",
+      "title": "Kaggle Getting Started competitions",
+      "organisation": "Kaggle",
+      "category": "hackathon",
+      "summary": "Beginner competitions that teach the basics of machine learning on real datasets.",
+      "url": "https://www.kaggle.com/competitions",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "At your own pace",
+        "hoursPerWeek": 3,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "free",
+        "label": "Free"
+      },
+      "goals": [
+        "learn"
+      ],
+      "interests": [
+        "data",
+        "ai"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Open the Titanic competition and make a first submission",
+      "caution": null,
+      "source": {
+        "url": "https://www.kaggle.com/competitions",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "jnuc-diversity-2027",
+      "title": "JNUC 2027 Diversity Sponsorship",
+      "organisation": "Jamf",
+      "category": "scholarship",
+      "summary": "Sponsored places for ten people in technology at the Jamf user conference in Anaheim, California.",
+      "url": "https://www.jamf.com/blog/jnuc-diversity-sponsorship/",
+      "location": {
+        "mode": "in-person",
+        "city": "Anaheim",
+        "country": "US"
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2027-03-01",
+          "label": "Applications close, 5 pm Central"
+        }
+      ],
+      "startsOn": "2027-10-26",
+      "endsOn": "2027-10-28",
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "3 days, plus travel",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "funded",
+        "label": "Registration is covered. Check travel terms"
+      },
+      "goals": [
+        "network",
+        "travel",
+        "funding"
+      ],
+      "interests": [
+        "software"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You have not received this sponsorship before",
+          "You meet the remaining terms on the page"
+        ]
+      },
+      "nextAction": "Read the sponsorship terms and apply",
+      "caution": null,
+      "source": {
+        "url": "https://www.jamf.com/blog/jnuc-diversity-sponsorship/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "si-global-professionals-2027",
+      "title": "Swedish Institute Scholarships for Global Professionals",
+      "organisation": "Swedish Institute",
+      "category": "scholarship",
+      "summary": "Scholarships that cover tuition for a master’s degree in Sweden.",
+      "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "location": {
+        "mode": "in-person",
+        "city": "Stockholm",
+        "country": "SE"
+      },
+      "opensOn": "2027-02-08",
+      "deadlines": [
+        {
+          "date": "2027-01-15",
+          "label": "Apply for the master’s programme first"
+        },
+        {
+          "date": "2027-02-24",
+          "label": "Scholarship application closes"
+        }
+      ],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "A full-time master’s degree",
+        "hoursPerWeek": null,
+        "fullTime": true
+      },
+      "cost": {
+        "type": "funded",
+        "label": "Tuition is covered"
+      },
+      "goals": [
+        "learn",
+        "funding",
+        "travel"
+      ],
+      "interests": [
+        "leadership",
+        "social-impact",
+        "education"
+      ],
+      "eligibility": {
+        "citizenship": [
+          "AM",
+          "AZ",
+          "BD",
+          "BY",
+          "BO",
+          "BR",
+          "CO",
+          "EC",
+          "EG",
+          "ET",
+          "GE",
+          "GT",
+          "ID",
+          "IQ",
+          "JO",
+          "KE",
+          "LR",
+          "MY",
+          "MX",
+          "MD",
+          "MA",
+          "NG",
+          "PE",
+          "PH",
+          "RW",
+          "SN",
+          "ZA",
+          "TZ",
+          "TH",
+          "UG",
+          "UA",
+          "UZ",
+          "VN",
+          "ZM"
+        ],
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": "bachelor",
+        "finalYearOk": true,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "You applied for an eligible master’s programme by 15 January",
+          "You can show work and leadership experience"
+        ]
+      },
+      "nextAction": "Apply for an eligible master’s programme by 15 January",
+      "caution": "Universities are across Sweden. Stockholm is shown as a placeholder.",
+      "source": {
+        "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "global-shapers",
+      "title": "Global Shapers Community",
+      "organisation": "World Economic Forum",
+      "category": "community",
+      "summary": "A network of city hubs where people under 30 run local projects.",
+      "url": "https://www.globalshapers.org/",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": "Each hub recruits on its own schedule",
+      "commitment": {
+        "label": "Set by your local hub",
+        "hoursPerWeek": 3,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "unknown",
+        "label": "Cost not stated"
+      },
+      "goals": [
+        "network",
+        "impact"
+      ],
+      "interests": [
+        "leadership",
+        "social-impact"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": 29,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "Your nearest hub is recruiting"
+        ]
+      },
+      "nextAction": "Find your nearest hub and ask when it next recruits",
+      "caution": null,
+      "source": {
+        "url": "https://www.globalshapers.org/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "gdg-bangalore",
+      "title": "Google Developer Group Bangalore",
+      "organisation": "GDG Bangalore",
+      "category": "community",
+      "summary": "A local community that runs workshops and meetups on Google technology.",
+      "url": "https://gdg.community.dev/gdg-bangalore/",
+      "location": {
+        "mode": "in-person",
+        "city": "Bengaluru",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "Occasional events",
+        "hoursPerWeek": 1,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "unknown",
+        "label": "Cost not stated"
+      },
+      "goals": [
+        "network",
+        "learn"
+      ],
+      "interests": [
+        "software",
+        "ai"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Join the chapter to hear about its next event",
+      "caution": null,
+      "source": {
+        "url": "https://gdg.community.dev/gdg-bangalore/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "foss-united-blr",
+      "title": "FOSS United Bengaluru",
+      "organisation": "FOSS United",
+      "category": "community",
+      "summary": "A city community that hosts regular meetups and workshops on free and open source software.",
+      "url": "https://fossunited.org/c/bengaluru",
+      "location": {
+        "mode": "in-person",
+        "city": "Bengaluru",
+        "country": "IN"
+      },
+      "opensOn": null,
+      "deadlines": [],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": true,
+      "dateNote": null,
+      "commitment": {
+        "label": "About one meetup a month",
+        "hoursPerWeek": 1,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "unknown",
+        "label": "Cost not stated"
+      },
+      "goals": [
+        "network",
+        "learn"
+      ],
+      "interests": [
+        "open-source",
+        "software"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": []
+      },
+      "nextAction": "Check the page for the next meetup",
+      "caution": null,
+      "source": {
+        "url": "https://fossunited.org/c/bengaluru",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "startup-india-seed-fund",
+      "title": "Startup India Seed Fund Scheme",
+      "organisation": "Government of India",
+      "category": "grant",
+      "summary": "Seed funding for Indian startups through approved incubators.",
+      "url": "https://seedfund.startupindia.gov.in/",
+      "location": {
+        "mode": "online",
+        "city": null,
+        "country": null
+      },
+      "opensOn": null,
+      "deadlines": [
+        {
+          "date": "2026-05-31",
+          "label": "Final date for startups"
+        }
+      ],
+      "startsOn": null,
+      "endsOn": null,
+      "alwaysOpen": false,
+      "dateNote": null,
+      "commitment": {
+        "label": "Set by the incubator",
+        "hoursPerWeek": null,
+        "fullTime": false
+      },
+      "cost": {
+        "type": "funded",
+        "label": "Funding for startups"
+      },
+      "goals": [
+        "startup",
+        "funding"
+      ],
+      "interests": [
+        "startups"
+      ],
+      "eligibility": {
+        "citizenship": null,
+        "excludedResidence": null,
+        "minAge": null,
+        "maxAge": null,
+        "minEducation": null,
+        "finalYearOk": false,
+        "minExperienceYears": null,
+        "studentRule": null,
+        "group": null,
+        "confirm": [
+          "Your startup is recognised under the scheme"
+        ]
+      },
+      "nextAction": "Watch the page for a new application window",
+      "caution": "Kept in the catalogue to show how closed listings are removed.",
+      "source": {
+        "url": "https://seedfund.startupindia.gov.in/",
+        "level": "official",
+        "checkedOn": "2026-12-23"
+      }
+    }
+  ]
+}

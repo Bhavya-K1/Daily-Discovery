@@ -1,0 +1,13 @@
+{
+  "name": "daily-discovery",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small daily shortlist of opportunities you can actually take up.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:data": "node tools/check-data.mjs"
+  }
+}

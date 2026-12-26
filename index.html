@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://hn.algolia.com https://dev.to; base-uri 'none'; form-action 'none'">
+<meta name="description" content="A small daily shortlist of opportunities you can actually take up.">
+<title>Daily Discovery</title>
+<link rel="icon" href="src/ui/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="src/ui/style.css">
+<script type="module" src="src/ui/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<main id="main" tabindex="-1"><p class="loading">Preparing your shortlist…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+<noscript>Daily Discovery needs JavaScript to build your shortlist in the browser.</noscript>
+</body>
+</html>
